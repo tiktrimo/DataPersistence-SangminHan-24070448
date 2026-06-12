@@ -29,6 +29,19 @@ DataPersistence-SangminHan-24070448/
   DataPersistence.sln
 ```
 
+## 빌드 및 실행 결과
+
+```
+[CREATE] 시료 3종 + 주문 2건 저장
+[READ]   전체 목록 정상 조회
+[UPDATE] S-001 재고 100 -> 70ea, 주문 PRODUCING -> CONFIRMED
+[DELETE] S-002 삭제 후 시료 수: 2종
+[PERSIST] 재시작 후 재로드 - 변경된 상태(재고 70ea, CONFIRMED) 유지 확인
+```
+
+- Build: MSBuild Debug|x64 — 에러/경고 없음
+- 데이터 영속성(파일 재로드) 검증 완료
+
 ## 저장 방식
 
 | 항목 | 내용 |
